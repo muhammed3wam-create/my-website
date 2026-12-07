@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Mohammed.3wam - Professional Web Developer specializing in custom websites and landing pages.">
+    <title>Mohammed.3wam | Professional Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">MA<span class="accent">.</span></a>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link btn-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Welcome, I'm</span>
+                <h1 class="hero-title glitch" data-text="Mohammed.3wam">Mohammed.3wam<span class="text-gradient"></span>
+                </h1>
+                <h2 class="hero-role">Professional Web Developer</h2>
+                <p class="hero-description">
+                    I build accessible, pixel-perfect, and performant web experiences.
+                    Specializing in creating modern websites that help small businesses and individuals stand out
+                    online.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get a Quote</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block-visual">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="code-body">
+                        <p><span class="keyword">const</span> <span class="class-name">developer</span> = {</p>
+                        <p class="indent">name: <span class="string">"Mohammed"</span>,</p>
+                        <p class="indent">role: <span class="string">"Web Developer"</span>,</p>
+                        <p class="indent">skills: [</p>
+                        <p class="double-indent"><span class="string">"HTML5/CSS3"</span>,</p>
+                        <p class="double-indent"><span class="string">"JavaScript"</span>,</p>
+                        <p class="double-indent"><span class="string">"Responsive Design"</span></p>
+                        <p class="indent">],</p>
+                        <p class="indent">focus: <span class="string">"Client Success"</span></p>
+                        <p>};</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <section id="about" class="about-section hidden-section">
+        <div class="container about-container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image-placeholder">
+                    <div class="img-wrapper">
+                        <img src="images/profile.jpg" alt="Mohammed.3wam"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 18px;">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I am a Web Developer with a genuine passion for building clean, user-friendly digital
+                        experiences.
+                        I focus on translating your vision into responsive, high-performance websites—whether it's a
+                        sleek landing page or a professional portfolio.
+                    </p>
+                    <p>
+                        I believe in clear communication and delivering real value without overcomplicating the process.
+                        My goal is simple: to help you succeed online with a website that looks great and works
+                        perfectly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section hidden-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Services</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-desktop"></i>
+                    <h3>Custom Web Development</h3>
+                    <p>Tailor-made websites built from scratch to fit your specific needs and brand identity.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Responsive Design</h3>
+                    <p>Websites that look and function perfectly on all devices, from desktops to mobile phones.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Landing Pages</h3>
+                    <p>High-conversion landing pages designed to capture leads and showcase your products.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <h3>Performance Optimization</h3>
+                    <p>Speed optimization to ensure fast loading times and better user retention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section hidden-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <h3 class="subsection-title">Core Technologies</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h4>HTML5</h4>
+                    <p>Semantic Structure</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h4>CSS3</h4>
+                    <p>Modern Layouts</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h4>JavaScript</h4>
+                    <p>Interactive Logic</p>
+                </div>
+            </div>
+
+            <h3 class="subsection-title" style="margin-top: 40px;">Tools & Workflow</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h4>Git</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h4>VS Code</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-figma"></i>
+                    <h4>Figma</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section hidden-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Selected Works</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Sudoku Solver Web App</h3>
+                        <p class="project-desc">A fully interactive web application implemented in JavaScript. Features
+                            a dynamic grid, real-time input validation, and an efficient algorithm visualized for the
+                            user.</p>
+                        <ul class="project-details">
+                            <li><i class="fas fa-check"></i> Advanced DOM Manipulation</li>
+                            <li><i class="fas fa-check"></i> Interactive Game Logic</li>
+                            <li><i class="fas fa-check"></i> Responsive Grid System</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="sudoku.html" class="btn-sm btn-outline">View App <i
+                                    class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Medical Prediction Dashboard</h3>
+                        <p class="project-desc">A modern frontend interface for a health prediction system. Users can
+                            input symptoms via a responsive form and visualize diagnostic results instantly.</p>
+                        <ul class="project-details">
+                            <li><i class="fas fa-check"></i> Complex Form Handling</li>
+                            <li><i class="fas fa-check"></i> Data Visualization UI</li>
+                            <li><i class="fas fa-check"></i> Seamless User Experience</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/Mohammed3WAM/Medicine-Recommendation-system.git" target="_blank"
+                                class="btn-sm btn-outline">View Code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section hidden-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Start Your Project</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p style="margin-bottom: 30px; color: var(--text-secondary);">
+                        Ready to establish your professional online presence? Contact me today to discuss your website
+                        needs.
+                    </p>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Sohag, Egypt</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>mohamedashrefabdalside@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+20 120 100 6243</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Mohammed3WAM" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mohamed-a-3wam-654902331" target="_blank"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p>Copyright &copy; Mohamed Ashref Abdalside | Web Developer</p>
+            <a href="#home" class="back-to-top">Back to Top <i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
