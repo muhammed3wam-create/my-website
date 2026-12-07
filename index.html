@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio of Mohammed.3wam - Professional Web Developer specializing in custom websites and landing pages.">
-    <title>Mohammed.3wam | Professional Web Developer</title>
+        content="Portfolio of Mohammed.3wam - Junior Penetration Tester, Ethical Hacker, and Network Security Specialist.">
+    <title>Mohammed.3wam | Junior Penetration Tester</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
         rel="stylesheet">
 
     <!-- CSS -->
@@ -28,7 +28,7 @@
 
     <nav class="navbar">
         <div class="container nav-container">
-            <a href="#home" class="logo">MA<span class="accent">.</span></a>
+            <a href="#home" class="logo">MA<span class="accent">.sec</span></a>
             <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
                 <i class="fas fa-moon"></i>
             </button>
@@ -40,7 +40,8 @@
             <ul class="nav-menu" id="nav-menu">
                 <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
                 <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Domains</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Arsenal</a></li>
                 <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
                 <li class="nav-item"><a href="#contact" class="nav-link btn-cta">Contact</a></li>
             </ul>
@@ -48,20 +49,20 @@
     </nav>
 
     <header id="home" class="hero-section">
+        <div class="cyber-grid-bg"></div>
         <div class="container hero-container">
             <div class="hero-content">
-                <span class="hero-subtitle">Welcome, I'm</span>
+                <span class="hero-subtitle"><i class="fas fa-terminal"></i> root@kali:~# whoami</span>
                 <h1 class="hero-title glitch" data-text="Mohammed.3wam">Mohammed.3wam<span class="text-gradient"></span>
                 </h1>
-                <h2 class="hero-role">Professional Web Developer</h2>
+                <h2 class="hero-role">Junior Penetration Tester</h2>
                 <p class="hero-description">
-                    I build accessible, pixel-perfect, and performant web experiences.
-                    Specializing in creating modern websites that help small businesses and individuals stand out
-                    online.
+                    Securing digital infrastructures through ethical hacking, vulnerability assessment, and resilient
+                    CCNA network architecture—combining offensive security with web development fundamentals.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get a Quote</a>
+                    <a href="#skills" class="btn btn-primary">Explore Arsenal</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
                 </div>
             </div>
             <div class="hero-visual">
@@ -70,17 +71,19 @@
                         <span class="dot red"></span>
                         <span class="dot yellow"></span>
                         <span class="dot green"></span>
+                        <span class="terminal-title">pentester@mu3wam: ~/profile.json</span>
                     </div>
                     <div class="code-body">
-                        <p><span class="keyword">const</span> <span class="class-name">developer</span> = {</p>
-                        <p class="indent">name: <span class="string">"Mohammed"</span>,</p>
-                        <p class="indent">role: <span class="string">"Web Developer"</span>,</p>
-                        <p class="indent">skills: [</p>
-                        <p class="double-indent"><span class="string">"HTML5/CSS3"</span>,</p>
-                        <p class="double-indent"><span class="string">"JavaScript"</span>,</p>
-                        <p class="double-indent"><span class="string">"Responsive Design"</span></p>
+                        <p><span class="keyword">const</span> <span class="class-name">pentester</span> = {</p>
+                        <p class="indent">name: <span class="string">"Mohammed.3wam"</span>,</p>
+                        <p class="indent">role: <span class="string">"Junior Penetration Tester"</span>,</p>
+                        <p class="indent">specialties: [</p>
+                        <p class="double-indent"><span class="string">"Ethical Hacking & Pentesting"</span>,</p>
+                        <p class="double-indent"><span class="string">"CCNA & Packet Tracer"</span>,</p>
+                        <p class="double-indent"><span class="string">"Linux Administration"</span>,</p>
+                        <p class="double-indent"><span class="string">"Web Dev (HTML/CSS/JS)"</span></p>
                         <p class="indent">],</p>
-                        <p class="indent">focus: <span class="string">"Client Success"</span></p>
+                        <p class="indent">status: <span class="string-green">"Ready to Secure Systems"</span></p>
                         <p>};</p>
                     </div>
                 </div>
@@ -93,30 +96,27 @@
 
     <section id="about" class="about-section hidden-section">
         <div class="container about-container">
-            <div class="section-header">
+            <div class="section-header" style="grid-column: 1 / -1; margin-bottom: 20px;">
                 <h2 class="section-title">About Me</h2>
                 <div class="section-line"></div>
             </div>
-            <div class="about-content">
-                <div class="about-image-placeholder">
-                    <div class="img-wrapper">
-                        <img src="images/profile.jpg" alt="Mohammed.3wam"
-                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 18px;">
-                    </div>
+            <div class="about-image-placeholder">
+                <div class="img-wrapper">
+                    <img src="images/profile.jpg" alt="Mohammed.3wam"
+                        style="width: 100%; height: 100%; object-fit: cover; border-radius: 18px;">
                 </div>
-                <div class="about-text">
-                    <p>
-                        I am a Web Developer with a genuine passion for building clean, user-friendly digital
-                        experiences.
-                        I focus on translating your vision into responsive, high-performance websites—whether it's a
-                        sleek landing page or a professional portfolio.
-                    </p>
-                    <p>
-                        I believe in clear communication and delivering real value without overcomplicating the process.
-                        My goal is simple: to help you succeed online with a website that looks great and works
-                        perfectly.
-                    </p>
-                </div>
+            </div>
+            <div class="about-text">
+                <p>
+                    I am a <strong>Junior Penetration Tester</strong> and engineering student with hands-on foundations
+                    in <strong>Ethical Hacking</strong>, <strong>Linux</strong> environments, and <strong>CCNA
+                        Networking</strong> using Cisco Packet Tracer.
+                </p>
+                <p>
+                    Alongside offensive security and vulnerability testing, I bring practical experience in frontend web
+                    development (HTML5, CSS3, JavaScript), allowing me to understand how web applications are built from
+                    the inside out—and how to effectively test and secure them.
+                </p>
             </div>
         </div>
     </section>
@@ -124,29 +124,30 @@
     <section id="services" class="services-section hidden-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">My Services</h2>
+                <h2 class="section-title">Core Focus & Services</h2>
                 <div class="section-line"></div>
             </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <i class="fas fa-desktop"></i>
-                    <h3>Custom Web Development</h3>
-                    <p>Tailor-made websites built from scratch to fit your specific needs and brand identity.</p>
+                    <i class="fas fa-user-secret"></i>
+                    <h3>Penetration Testing</h3>
+                    <p>Reconnaissance, vulnerability scanning, and exploitation across web applications and network
+                        services.</p>
                 </div>
                 <div class="service-card">
-                    <i class="fas fa-mobile-alt"></i>
-                    <h3>Responsive Design</h3>
-                    <p>Websites that look and function perfectly on all devices, from desktops to mobile phones.</p>
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Network Architecture (CCNA)</h3>
+                    <p>Designing, routing, switching, and securing enterprise topologies in Cisco Packet Tracer.</p>
                 </div>
                 <div class="service-card">
-                    <i class="fas fa-rocket"></i>
-                    <h3>Landing Pages</h3>
-                    <p>High-conversion landing pages designed to capture leads and showcase your products.</p>
+                    <i class="fab fa-linux"></i>
+                    <h3>Linux Administration</h3>
+                    <p>Command-line operations, system hardening, permissions auditing, and Bash automation.</p>
                 </div>
                 <div class="service-card">
-                    <i class="fas fa-tachometer-alt"></i>
-                    <h3>Performance Optimization</h3>
-                    <p>Speed optimization to ensure fast loading times and better user retention.</p>
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Building responsive, clean, and modern web interfaces using HTML5, CSS3, and JavaScript.</p>
                 </div>
             </div>
         </div>
@@ -155,11 +156,82 @@
     <section id="skills" class="skills-section hidden-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Technical Expertise</h2>
+                <h2 class="section-title">Technical Arsenal & Skills</h2>
                 <div class="section-line"></div>
             </div>
 
-            <h3 class="subsection-title">Core Technologies</h3>
+            <!-- 1. Pentesting & Ethical Hacking Tools -->
+            <h3 class="subsection-title"><i class="fas fa-shield-alt"></i> Penetration Testing & Ethical Hacking</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-radar"></i>
+                    <h4>Nmap & Netcat</h4>
+                    <p>Port Scanning & Enumeration</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-bug"></i>
+                    <h4>Burp Suite</h4>
+                    <p>Web Proxy & Traffic Interception</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-bomb"></i>
+                    <h4>Metasploit Framework</h4>
+                    <p>Exploitation & Post-Exploitation</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h4>SQLmap</h4>
+                    <p>Automated SQL Injection</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-folder-open"></i>
+                    <h4>Gobuster & Dirb</h4>
+                    <p>Directory & DNS Brute-Forcing</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-search"></i>
+                    <h4>Nikto & Enum4linux</h4>
+                    <p>Web & SMB Vulnerability Scanning</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-key"></i>
+                    <h4>Hydra, John & Hashcat</h4>
+                    <p>Credential Auditing & Cracking</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-globe"></i>
+                    <h4>OWASP Top 10</h4>
+                    <p>SQLi, XSS, CSRF, IDOR Testing</p>
+                </div>
+            </div>
+
+            <!-- 2. Networking & Linux -->
+            <h3 class="subsection-title" style="margin-top: 50px;"><i class="fas fa-server"></i> Networking (CCNA) & Linux</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-project-diagram"></i>
+                    <h4>Cisco Packet Tracer</h4>
+                    <p>Network Simulation & Lab Design</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-sitemap"></i>
+                    <h4>CCNA Routing & Switching</h4>
+                    <p>VLANs, OSPF, ACLs, Subnetting</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-wave-square"></i>
+                    <h4>Wireshark</h4>
+                    <p>Packet Sniffing & Traffic Analysis</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-linux"></i>
+                    <h4>Kali & Ubuntu Linux</h4>
+                    <p>CLI, Bash & Privilege Escalation</p>
+                </div>
+            </div>
+
+            <!-- 3. Retained Web Development & Workflow Skills -->
+            <h3 class="subsection-title" style="margin-top: 50px;"><i class="fas fa-laptop-code"></i> Web Development & Workflow</h3>
             <div class="skills-grid">
                 <div class="skill-card">
                     <i class="fab fa-html5"></i>
@@ -176,21 +248,20 @@
                     <h4>JavaScript</h4>
                     <p>Interactive Logic</p>
                 </div>
-            </div>
-
-            <h3 class="subsection-title" style="margin-top: 40px;">Tools & Workflow</h3>
-            <div class="skills-grid">
                 <div class="skill-card">
                     <i class="fab fa-git-alt"></i>
-                    <h4>Git</h4>
+                    <h4>Git & GitHub</h4>
+                    <p>Version Control</p>
                 </div>
                 <div class="skill-card">
                     <i class="fas fa-code"></i>
                     <h4>VS Code</h4>
+                    <p>Development Environment</p>
                 </div>
                 <div class="skill-card">
                     <i class="fab fa-figma"></i>
                     <h4>Figma</h4>
+                    <p>UI Prototyping</p>
                 </div>
             </div>
         </div>
@@ -199,13 +270,42 @@
     <section id="projects" class="projects-section hidden-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Selected Works</h2>
+                <h2 class="section-title">Labs & Selected Works</h2>
                 <div class="section-line"></div>
             </div>
             <div class="projects-grid">
-                <!-- Project 1 -->
+                <!-- Security Lab 1 -->
                 <div class="project-card">
                     <div class="project-content">
+                        <span class="project-badge">Network Security Lab</span>
+                        <h3>Enterprise Topology & ACL Hardening</h3>
+                        <p class="project-desc">Designed and configured a segmented multi-department enterprise network
+                            using Cisco Packet Tracer to prevent unauthorized access and lateral movement.</p>
+                        <ul class="project-details">
+                            <li><i class="fas fa-check"></i> VLAN Segmentation & Inter-VLAN Routing</li>
+                            <li><i class="fas fa-check"></i> OSPF Dynamic Routing & NAT Configuration</li>
+                            <li><i class="fas fa-check"></i> Extended Access Control Lists (ACLs)</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Security Lab 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <span class="project-badge">Pentesting & Linux</span>
+                        <h3>Vulnerability Assessment & CTF Labs</h3>
+                        <p class="project-desc">Hands-on exploitation and Linux privilege escalation practice across
+                            vulnerable virtual machines and OverTheWire wargames.</p>
+                        <ul class="project-details">
+                            <li><i class="fas fa-check"></i> Enumeration with Nmap, Gobuster & Enum4linux</li>
+                            <li><i class="fas fa-check"></i> Web Exploitation via Burp Suite & SQLmap</li>
+                            <li><i class="fas fa-check"></i> Linux Permissions & Privilege Escalation</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Retained Project 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <span class="project-badge">Web App</span>
                         <h3>Sudoku Solver Web App</h3>
                         <p class="project-desc">A fully interactive web application implemented in JavaScript. Features
                             a dynamic grid, real-time input validation, and an efficient algorithm visualized for the
@@ -221,9 +321,10 @@
                         </div>
                     </div>
                 </div>
-                <!-- Project 2 -->
+                <!-- Retained Project 2 -->
                 <div class="project-card">
                     <div class="project-content">
+                        <span class="project-badge">UI & Data</span>
                         <h3>Medical Prediction Dashboard</h3>
                         <p class="project-desc">A modern frontend interface for a health prediction system. Users can
                             input symptoms via a responsive form and visualize diagnostic results instantly.</p>
@@ -245,14 +346,13 @@
     <section id="contact" class="contact-section hidden-section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Start Your Project</h2>
+                <h2 class="section-title">Initialize Connection</h2>
                 <div class="section-line"></div>
             </div>
             <div class="contact-grid">
                 <div class="contact-info">
                     <p style="margin-bottom: 30px; color: var(--text-secondary);">
-                        Ready to establish your professional online presence? Contact me today to discuss your website
-                        needs.
+                        Looking for a dedicated Junior Penetration Tester or security collaborator? Reach out directly.
                     </p>
                     <div class="contact-item">
                         <i class="fas fa-map-marker-alt"></i>
@@ -293,7 +393,7 @@
                             <input type="email" placeholder="Your Email" required>
                         </div>
                         <div class="form-group">
-                            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                            <textarea placeholder="Tell me about your security needs or project..." rows="5" required></textarea>
                         </div>
                         <button type="submit" class="btn btn-primary btn-block">Send Message</button>
                     </form>
@@ -304,7 +404,7 @@
 
     <footer>
         <div class="container footer-container">
-            <p>Copyright &copy; Mohamed Ashref Abdalside | Web Developer</p>
+            <p>Copyright © Mohamed Ashref Abdalside | Junior Penetration Tester</p>
             <a href="#home" class="back-to-top">Back to Top <i class="fas fa-arrow-up"></i></a>
         </div>
     </footer>
